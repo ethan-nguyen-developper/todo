@@ -18,7 +18,9 @@ function Todo() {
 
     return (
         <>
-            <h1>Bienvenue sur ma todo</h1>
+            <h1 className="titles">Bienvenue sur ma todo</h1>
+
+            <p className="texts">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptate amet voluptatibus laboriosam, repudiandae saepe eos ullam, corrupti eaque a deleniti ipsum consectetur, excepturi deserunt placeat nam asperiores cupiditate libero sed.</p>
 
             <input type="text" value={todo} onChange={(e) => setTodo(e.target.value)} placeholder="Saisir votre todo..." />
 

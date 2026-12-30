@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Audiowide&family=Zen+Dots&display=swap");
+
 .counter {
   font-size: 16px;
   padding: 5px 10px;
@@ -181,4 +183,15 @@
     right: 0;
     border-right-color: var(--border);
   }
+}
+
+body {
+  background-color: blue;
+}
+
+.titles {
+ font-family: "Audiowide", sans-serif;
+}
+.texts {
+ font-family: "Zen Dots", sans-serif;
 }
