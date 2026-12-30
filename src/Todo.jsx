@@ -12,6 +12,10 @@ function Todo() {
         setTodos([ ... todos, todo])
     }
 
+    function deleteTodo(toDelete) {
+        setTodos([ ... todos.filter(todo => todo !== toDelete)])
+    }
+
     return (
         <>
             <h1>Bienvenue sur ma todo</h1>
@@ -22,7 +26,10 @@ function Todo() {
 
             { todos.length>0 ?
                 todos.map((todo) => (
-                    <p key={todo}>{todo}</p>
+                    <>
+                        <p key={todo}>{todo}</p>
+                        <button onClick={() => deleteTodo(todo)}>X</button>
+                    </>
                 ))
             :
                 <p>Aucune todo trouvée</p>
