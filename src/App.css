@@ -185,13 +185,6 @@
   }
 }
 
-body {
-  background-color: blue;
-}
-
-.titles {
- font-family: "Audiowide", sans-serif;
-}
-.texts {
- font-family: "Zen Dots", sans-serif;
+.checked {
+  text-decoration: line-through;
 }
